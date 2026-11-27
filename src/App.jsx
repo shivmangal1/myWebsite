@@ -1,6 +1,6 @@
 import { Suspense, lazy, useEffect, useState } from 'react';
 import { Link, NavLink, Navigate, Outlet, Route, Routes, useLocation, useOutletContext } from 'react-router-dom';
-import shivImage from './assets/images/harmonic/pattern.png';
+import shivImage from './assets/images/shiv.png';
 import HarmonicPatterns from './components/HarmonicPatterns.jsx';
 import YoutubeCarousel from './components/YoutubeCarousel.jsx';
 import ContactSection from './components/ContactSection.jsx';
